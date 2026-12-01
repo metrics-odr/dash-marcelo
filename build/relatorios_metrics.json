@@ -1,6 +1,6 @@
 {
-  "gerado_em": "30/11/2026 09:23",
-  "hoje": "2026-11-30",
+  "gerado_em": "01/12/2026 16:56",
+  "hoje": "2026-12-01",
   "periodo_dados": {
     "de": "2026-07-25",
     "ate": "2026-11-16"
@@ -15,6 +15,216 @@
   },
   "periodos": {
     "hoje": {
+      "de": "2026-12-01",
+      "ate": "2026-12-01",
+      "total": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "leads": 0,
+        "mqls": 0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "convf": null,
+        "cpl": null,
+        "txmql": null,
+        "cpmql": null,
+        "checkins": null,
+        "txcheckin": null,
+        "cpcin": null,
+        "presencas": null,
+        "txpres": null,
+        "cpp": null,
+        "vendas": null,
+        "txvenda": null,
+        "fat": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "campanhas": [],
+      "top_anuncios": [],
+      "piores_anuncios": [],
+      "nota_saude": {
+        "nota": 0.0,
+        "provisoria": true,
+        "classificacao": "Crítico grave",
+        "motivo": "Nota provisória: sem dados suficientes para aquisicao, conversao_pagina, qualificacao, vendas, consistencia.",
+        "subnotas": {
+          "aquisicao": null,
+          "conversao_pagina": null,
+          "qualificacao": null,
+          "vendas": null,
+          "consistencia": null,
+          "confiabilidade_dados": 0.0
+        }
+      },
+      "whatsapp_numeros": {
+        "periodo_label": "Hoje",
+        "periodo_range": "01/12/2026 a 01/12/2026",
+        "gasto": "R$ 0,00",
+        "cpm": "—",
+        "ctr": "—",
+        "connect_rate": "Não disponível",
+        "conv_lp": "Não disponível",
+        "leads": "0",
+        "cpl": "—",
+        "mqls": "0",
+        "cpa_cpmql": "—",
+        "vendas": "Não disponível",
+        "faturamento": "Não disponível",
+        "cac": "Não disponível",
+        "roas": "Não disponível",
+        "ticket_medio": "Não disponível",
+        "saude_funil": "0.0/10 — Crítico grave (provisória)"
+      },
+      "comparativo_periodo_anterior": {
+        "range": {
+          "de": "2026-11-30",
+          "ate": "2026-11-30"
+        },
+        "metodo": "período imediatamente anterior, mesma duração",
+        "total": {
+          "gasto": 0.0,
+          "impr": 0.0,
+          "cliques": 0.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpm": null,
+          "ctr": null,
+          "cpc": null,
+          "convf": null,
+          "cpl": null,
+          "txmql": null,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        "variacao": {
+          "gasto": {
+            "atual": 0.0,
+            "anterior": 0.0,
+            "delta_abs": 0.0,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "estavel",
+            "material": false
+          },
+          "impr": {
+            "atual": 0.0,
+            "anterior": 0.0,
+            "delta_abs": 0.0,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "estavel",
+            "material": false
+          },
+          "cliques": {
+            "atual": 0.0,
+            "anterior": 0.0,
+            "delta_abs": 0.0,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "estavel",
+            "material": false
+          },
+          "leads": {
+            "atual": 0,
+            "anterior": 0,
+            "delta_abs": 0,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "estavel",
+            "material": false
+          },
+          "mqls": {
+            "atual": 0,
+            "anterior": 0,
+            "delta_abs": 0,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "estavel",
+            "material": false
+          },
+          "cpm": {
+            "atual": null,
+            "anterior": null,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "ctr": {
+            "atual": null,
+            "anterior": null,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "cpc": {
+            "atual": null,
+            "anterior": null,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "cpl": {
+            "atual": null,
+            "anterior": null,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "convf": {
+            "atual": null,
+            "anterior": null,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "txmql": {
+            "atual": null,
+            "anterior": null,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "cpmql": {
+            "atual": null,
+            "anterior": null,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          }
+        }
+      },
+      "criativos_consolidado": []
+    },
+    "ontem": {
       "de": "2026-11-30",
       "ate": "2026-11-30",
       "total": {
@@ -61,7 +271,7 @@
         }
       },
       "whatsapp_numeros": {
-        "periodo_label": "Hoje",
+        "periodo_label": "Ontem",
         "periodo_range": "30/11/2026 a 30/11/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
@@ -224,9 +434,9 @@
       },
       "criativos_consolidado": []
     },
-    "ontem": {
+    "3d": {
       "de": "2026-11-29",
-      "ate": "2026-11-29",
+      "ate": "2026-12-01",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -271,8 +481,8 @@
         }
       },
       "whatsapp_numeros": {
-        "periodo_label": "Ontem",
-        "periodo_range": "29/11/2026 a 29/11/2026",
+        "periodo_label": "3 dias",
+        "periodo_range": "29/11/2026 a 01/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -291,7 +501,7 @@
       },
       "comparativo_periodo_anterior": {
         "range": {
-          "de": "2026-11-28",
+          "de": "2026-11-26",
           "ate": "2026-11-28"
         },
         "metodo": "período imediatamente anterior, mesma duração",
@@ -434,219 +644,9 @@
       },
       "criativos_consolidado": []
     },
-    "3d": {
-      "de": "2026-11-28",
-      "ate": "2026-11-30",
-      "total": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "leads": 0,
-        "mqls": 0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "convf": null,
-        "cpl": null,
-        "txmql": null,
-        "cpmql": null,
-        "checkins": null,
-        "txcheckin": null,
-        "cpcin": null,
-        "presencas": null,
-        "txpres": null,
-        "cpp": null,
-        "vendas": null,
-        "txvenda": null,
-        "fat": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "campanhas": [],
-      "top_anuncios": [],
-      "piores_anuncios": [],
-      "nota_saude": {
-        "nota": 0.0,
-        "provisoria": true,
-        "classificacao": "Crítico grave",
-        "motivo": "Nota provisória: sem dados suficientes para aquisicao, conversao_pagina, qualificacao, vendas, consistencia.",
-        "subnotas": {
-          "aquisicao": null,
-          "conversao_pagina": null,
-          "qualificacao": null,
-          "vendas": null,
-          "consistencia": null,
-          "confiabilidade_dados": 0.0
-        }
-      },
-      "whatsapp_numeros": {
-        "periodo_label": "3 dias",
-        "periodo_range": "28/11/2026 a 30/11/2026",
-        "gasto": "R$ 0,00",
-        "cpm": "—",
-        "ctr": "—",
-        "connect_rate": "Não disponível",
-        "conv_lp": "Não disponível",
-        "leads": "0",
-        "cpl": "—",
-        "mqls": "0",
-        "cpa_cpmql": "—",
-        "vendas": "Não disponível",
-        "faturamento": "Não disponível",
-        "cac": "Não disponível",
-        "roas": "Não disponível",
-        "ticket_medio": "Não disponível",
-        "saude_funil": "0.0/10 — Crítico grave (provisória)"
-      },
-      "comparativo_periodo_anterior": {
-        "range": {
-          "de": "2026-11-25",
-          "ate": "2026-11-27"
-        },
-        "metodo": "período imediatamente anterior, mesma duração",
-        "total": {
-          "gasto": 0.0,
-          "impr": 0.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": null,
-          "ctr": null,
-          "cpc": null,
-          "convf": null,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        "variacao": {
-          "gasto": {
-            "atual": 0.0,
-            "anterior": 0.0,
-            "delta_abs": 0.0,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "estavel",
-            "material": false
-          },
-          "impr": {
-            "atual": 0.0,
-            "anterior": 0.0,
-            "delta_abs": 0.0,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "estavel",
-            "material": false
-          },
-          "cliques": {
-            "atual": 0.0,
-            "anterior": 0.0,
-            "delta_abs": 0.0,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "estavel",
-            "material": false
-          },
-          "leads": {
-            "atual": 0,
-            "anterior": 0,
-            "delta_abs": 0,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "estavel",
-            "material": false
-          },
-          "mqls": {
-            "atual": 0,
-            "anterior": 0,
-            "delta_abs": 0,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "estavel",
-            "material": false
-          },
-          "cpm": {
-            "atual": null,
-            "anterior": null,
-            "delta_abs": null,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "sem_dado",
-            "material": false
-          },
-          "ctr": {
-            "atual": null,
-            "anterior": null,
-            "delta_abs": null,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "sem_dado",
-            "material": false
-          },
-          "cpc": {
-            "atual": null,
-            "anterior": null,
-            "delta_abs": null,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "sem_dado",
-            "material": false
-          },
-          "cpl": {
-            "atual": null,
-            "anterior": null,
-            "delta_abs": null,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "sem_dado",
-            "material": false
-          },
-          "convf": {
-            "atual": null,
-            "anterior": null,
-            "delta_abs": null,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "sem_dado",
-            "material": false
-          },
-          "txmql": {
-            "atual": null,
-            "anterior": null,
-            "delta_abs": null,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "sem_dado",
-            "material": false
-          },
-          "cpmql": {
-            "atual": null,
-            "anterior": null,
-            "delta_abs": null,
-            "delta_pct": null,
-            "delta_pp": null,
-            "direcao": "sem_dado",
-            "material": false
-          }
-        }
-      },
-      "criativos_consolidado": []
-    },
     "7d": {
-      "de": "2026-11-24",
-      "ate": "2026-11-30",
+      "de": "2026-11-25",
+      "ate": "2026-12-01",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -692,7 +692,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "7 dias",
-        "periodo_range": "24/11/2026 a 30/11/2026",
+        "periodo_range": "25/11/2026 a 01/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -711,8 +711,8 @@
       },
       "comparativo_periodo_anterior": {
         "range": {
-          "de": "2026-11-17",
-          "ate": "2026-11-23"
+          "de": "2026-11-18",
+          "ate": "2026-11-24"
         },
         "metodo": "período imediatamente anterior, mesma duração",
         "total": {
@@ -855,8 +855,8 @@
       "criativos_consolidado": []
     },
     "14d": {
-      "de": "2026-11-17",
-      "ate": "2026-11-30",
+      "de": "2026-11-18",
+      "ate": "2026-12-01",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -902,7 +902,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "14 dias",
-        "periodo_range": "17/11/2026 a 30/11/2026",
+        "periodo_range": "18/11/2026 a 01/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -921,23 +921,23 @@
       },
       "comparativo_periodo_anterior": {
         "range": {
-          "de": "2026-11-03",
-          "ate": "2026-11-16"
+          "de": "2026-11-04",
+          "ate": "2026-11-17"
         },
         "metodo": "período imediatamente anterior, mesma duração",
         "total": {
-          "gasto": 8322.48,
-          "impr": 99380.0,
-          "cliques": 832.0,
-          "leads": 260,
-          "mqls": 54,
-          "cpm": 83.74,
-          "ctr": 0.0084,
-          "cpc": 10.0,
-          "convf": 0.3125,
-          "cpl": 32.01,
-          "txmql": 0.2077,
-          "cpmql": 154.12,
+          "gasto": 7341.23,
+          "impr": 83604.0,
+          "cliques": 697.0,
+          "leads": 224,
+          "mqls": 51,
+          "cpm": 87.81,
+          "ctr": 0.0083,
+          "cpc": 10.53,
+          "convf": 0.3214,
+          "cpl": 32.77,
+          "txmql": 0.2277,
+          "cpmql": 143.95,
           "checkins": null,
           "txcheckin": null,
           "cpcin": null,
@@ -954,8 +954,8 @@
         "variacao": {
           "gasto": {
             "atual": 0.0,
-            "anterior": 8322.4848322,
-            "delta_abs": -8322.4848,
+            "anterior": 7341.226739000003,
+            "delta_abs": -7341.2267,
             "delta_pct": -1.0,
             "delta_pp": null,
             "direcao": "melhorou",
@@ -963,8 +963,8 @@
           },
           "impr": {
             "atual": 0.0,
-            "anterior": 99380.0,
-            "delta_abs": -99380.0,
+            "anterior": 83604.0,
+            "delta_abs": -83604.0,
             "delta_pct": -1.0,
             "delta_pp": null,
             "direcao": "piorou",
@@ -972,8 +972,8 @@
           },
           "cliques": {
             "atual": 0.0,
-            "anterior": 832.0,
-            "delta_abs": -832.0,
+            "anterior": 697.0,
+            "delta_abs": -697.0,
             "delta_pct": -1.0,
             "delta_pp": null,
             "direcao": "piorou",
@@ -981,8 +981,8 @@
           },
           "leads": {
             "atual": 0,
-            "anterior": 260,
-            "delta_abs": -260,
+            "anterior": 224,
+            "delta_abs": -224,
             "delta_pct": -1.0,
             "delta_pp": null,
             "direcao": "piorou",
@@ -990,8 +990,8 @@
           },
           "mqls": {
             "atual": 0,
-            "anterior": 54,
-            "delta_abs": -54,
+            "anterior": 51,
+            "delta_abs": -51,
             "delta_pct": -1.0,
             "delta_pp": null,
             "direcao": "piorou",
@@ -999,7 +999,7 @@
           },
           "cpm": {
             "atual": null,
-            "anterior": 83.7440615033206,
+            "anterior": 87.80951556145644,
             "delta_abs": null,
             "delta_pct": null,
             "delta_pp": null,
@@ -1008,7 +1008,7 @@
           },
           "ctr": {
             "atual": null,
-            "anterior": 0.00837190581605957,
+            "anterior": 0.008336921678388594,
             "delta_abs": null,
             "delta_pct": null,
             "delta_pp": null,
@@ -1017,7 +1017,7 @@
           },
           "cpc": {
             "atual": null,
-            "anterior": 10.002986577163462,
+            "anterior": 10.532606512195127,
             "delta_abs": null,
             "delta_pct": null,
             "delta_pp": null,
@@ -1026,7 +1026,7 @@
           },
           "cpl": {
             "atual": null,
-            "anterior": 32.00955704692308,
+            "anterior": 32.77333365625002,
             "delta_abs": null,
             "delta_pct": null,
             "delta_pp": null,
@@ -1035,7 +1035,7 @@
           },
           "convf": {
             "atual": null,
-            "anterior": 0.3125,
+            "anterior": 0.321377331420373,
             "delta_abs": null,
             "delta_pct": null,
             "delta_pp": null,
@@ -1044,7 +1044,7 @@
           },
           "txmql": {
             "atual": null,
-            "anterior": 0.2076923076923077,
+            "anterior": 0.22767857142857142,
             "delta_abs": null,
             "delta_pct": null,
             "delta_pp": null,
@@ -1053,7 +1053,7 @@
           },
           "cpmql": {
             "atual": null,
-            "anterior": 154.1200894851852,
+            "anterior": 143.9456223333334,
             "delta_abs": null,
             "delta_pct": null,
             "delta_pp": null,
@@ -1065,6 +1065,1744 @@
       "criativos_consolidado": []
     },
     "30d": {
+      "de": "2026-11-02",
+      "ate": "2026-12-01",
+      "total": {
+        "gasto": 9005.21,
+        "impr": 110166.0,
+        "cliques": 937.0,
+        "leads": 282,
+        "mqls": 56,
+        "cpm": 81.74,
+        "ctr": 0.0085,
+        "cpc": 9.61,
+        "convf": 0.301,
+        "cpl": 31.93,
+        "txmql": 0.1986,
+        "cpmql": 160.81,
+        "checkins": null,
+        "txcheckin": null,
+        "cpcin": null,
+        "presencas": null,
+        "txpres": null,
+        "cpp": null,
+        "vendas": null,
+        "txvenda": null,
+        "fat": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "campanhas": [
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+          "gasto": 3039.19,
+          "impr": 52254.0,
+          "cliques": 454.0,
+          "leads": 89,
+          "mqls": 10,
+          "cpm": 58.16,
+          "ctr": 0.0087,
+          "cpc": 6.69,
+          "convf": 0.196,
+          "cpl": 34.15,
+          "txmql": 0.1124,
+          "cpmql": 303.92,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
+          "gasto": 2504.56,
+          "impr": 24139.0,
+          "cliques": 216.0,
+          "leads": 65,
+          "mqls": 10,
+          "cpm": 103.76,
+          "ctr": 0.0089,
+          "cpc": 11.6,
+          "convf": 0.3009,
+          "cpl": 38.53,
+          "txmql": 0.1538,
+          "cpmql": 250.46,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+          "gasto": 1532.56,
+          "impr": 14275.0,
+          "cliques": 111.0,
+          "leads": 41,
+          "mqls": 11,
+          "cpm": 107.36,
+          "ctr": 0.0078,
+          "cpc": 13.81,
+          "convf": 0.3694,
+          "cpl": 37.38,
+          "txmql": 0.2683,
+          "cpmql": 139.32,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+          "gasto": 655.51,
+          "impr": 5643.0,
+          "cliques": 62.0,
+          "leads": 5,
+          "mqls": 0,
+          "cpm": 116.16,
+          "ctr": 0.011,
+          "cpc": 10.57,
+          "convf": 0.0806,
+          "cpl": 131.1,
+          "txmql": 0.0,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
+          "gasto": 385.76,
+          "impr": 5251.0,
+          "cliques": 25.0,
+          "leads": 9,
+          "mqls": 2,
+          "cpm": 73.46,
+          "ctr": 0.0048,
+          "cpc": 15.43,
+          "convf": 0.36,
+          "cpl": 42.86,
+          "txmql": 0.2222,
+          "cpmql": 192.88,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
+          "gasto": 317.64,
+          "impr": 2801.0,
+          "cliques": 26.0,
+          "leads": 4,
+          "mqls": 0,
+          "cpm": 113.4,
+          "ctr": 0.0093,
+          "cpc": 12.22,
+          "convf": 0.1538,
+          "cpl": 79.41,
+          "txmql": 0.0,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
+          "gasto": 306.12,
+          "impr": 3296.0,
+          "cliques": 31.0,
+          "leads": 5,
+          "mqls": 1,
+          "cpm": 92.87,
+          "ctr": 0.0094,
+          "cpc": 9.87,
+          "convf": 0.1613,
+          "cpl": 61.22,
+          "txmql": 0.2,
+          "cpmql": 306.12,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
+          "gasto": 225.21,
+          "impr": 2119.0,
+          "cliques": 11.0,
+          "leads": 2,
+          "mqls": 0,
+          "cpm": 106.28,
+          "ctr": 0.0052,
+          "cpc": 20.47,
+          "convf": 0.1818,
+          "cpl": 112.61,
+          "txmql": 0.0,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-10 | CostCap | 1-1-X | Marcelo",
+          "gasto": 38.66,
+          "impr": 388.0,
+          "cliques": 1.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpm": 99.64,
+          "ctr": 0.0026,
+          "cpc": 38.66,
+          "convf": 1.0,
+          "cpl": 38.66,
+          "txmql": 0.0,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
+          "gasto": 0.0,
+          "impr": 0.0,
+          "cliques": 0.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpm": null,
+          "ctr": null,
+          "cpc": null,
+          "convf": null,
+          "cpl": null,
+          "txmql": null,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "(sem campanha)",
+          "gasto": 0.0,
+          "impr": 0.0,
+          "cliques": 0.0,
+          "leads": 61,
+          "mqls": 22,
+          "cpm": null,
+          "ctr": null,
+          "cpc": null,
+          "convf": null,
+          "cpl": 0.0,
+          "txmql": 0.3607,
+          "cpmql": 0.0,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        }
+      ],
+      "top_anuncios": [
+        {
+          "nome": "AD07_vid_BTB_26-11_Auricelio",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
+          "conjunto": "AUTO | Advantage",
+          "amostra_ok": true,
+          "gasto": 1400.75,
+          "impr": 16660.0,
+          "cliques": 149.0,
+          "leads": 50,
+          "mqls": 9,
+          "cpm": 84.08,
+          "ctr": 0.0089,
+          "cpc": 9.4,
+          "convf": 0.3356,
+          "cpl": 28.01,
+          "txmql": 0.18,
+          "cpmql": 155.64,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD002_VIDEO_BTBExp-CAP",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+          "conjunto": "AUTO | Advantage | Mix Ads",
+          "amostra_ok": true,
+          "gasto": 2690.04,
+          "impr": 49150.0,
+          "cliques": 417.0,
+          "leads": 86,
+          "mqls": 9,
+          "cpm": 54.73,
+          "ctr": 0.0085,
+          "cpc": 6.45,
+          "convf": 0.2062,
+          "cpl": 31.28,
+          "txmql": 0.1047,
+          "cpmql": 298.89,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD07_vid_BTB_26-11_Auricelio",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+          "conjunto": "03 | AUTO | Advantage",
+          "amostra_ok": true,
+          "gasto": 847.19,
+          "impr": 8376.0,
+          "cliques": 55.0,
+          "leads": 21,
+          "mqls": 7,
+          "cpm": 101.15,
+          "ctr": 0.0066,
+          "cpc": 15.4,
+          "convf": 0.3818,
+          "cpl": 40.34,
+          "txmql": 0.3333,
+          "cpmql": 121.03,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD07_vid_BTB_26-11_Auricelio",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+          "conjunto": "02 | AUTO | Advantage",
+          "amostra_ok": false,
+          "gasto": 246.03,
+          "impr": 2090.0,
+          "cliques": 14.0,
+          "leads": 7,
+          "mqls": 2,
+          "cpm": 117.72,
+          "ctr": 0.0067,
+          "cpc": 17.57,
+          "convf": 0.5,
+          "cpl": 35.15,
+          "txmql": 0.2857,
+          "cpmql": 123.01,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD07_vid_BTB_26-11_Auricelio",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+          "conjunto": "01 | AUTO | Advantage",
+          "amostra_ok": false,
+          "gasto": 321.35,
+          "impr": 3087.0,
+          "cliques": 38.0,
+          "leads": 13,
+          "mqls": 2,
+          "cpm": 104.1,
+          "ctr": 0.0123,
+          "cpc": 8.46,
+          "convf": 0.3421,
+          "cpl": 24.72,
+          "txmql": 0.1538,
+          "cpmql": 160.68,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD002_VIDEO_BTBExp-CAP",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
+          "conjunto": "01 | AUTO | Advantage | Mix Ads",
+          "amostra_ok": false,
+          "gasto": 23.59,
+          "impr": 328.0,
+          "cliques": 1.0,
+          "leads": 1,
+          "mqls": 1,
+          "cpm": 71.93,
+          "ctr": 0.003,
+          "cpc": 23.59,
+          "convf": 1.0,
+          "cpl": 23.59,
+          "txmql": 1.0,
+          "cpmql": 23.59,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD21_img_BTB_26-11_Marcelo",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
+          "conjunto": "AUTO | Advantage | Mix Ads",
+          "amostra_ok": false,
+          "gasto": 160.98,
+          "impr": 1598.0,
+          "cliques": 22.0,
+          "leads": 4,
+          "mqls": 1,
+          "cpm": 100.74,
+          "ctr": 0.0138,
+          "cpc": 7.32,
+          "convf": 0.1818,
+          "cpl": 40.24,
+          "txmql": 0.25,
+          "cpmql": 160.98,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD04_BTB_26-11_Marcelo",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+          "conjunto": "AUTO | Advantage | Mix Ads",
+          "amostra_ok": false,
+          "gasto": 286.24,
+          "impr": 2789.0,
+          "cliques": 36.0,
+          "leads": 3,
+          "mqls": 1,
+          "cpm": 102.63,
+          "ctr": 0.0129,
+          "cpc": 7.95,
+          "convf": 0.0833,
+          "cpl": 95.41,
+          "txmql": 0.3333,
+          "cpmql": 286.24,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD002_VIDEO_BTBExp-CAP",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
+          "conjunto": "03 | AUTO | Advantage | Mix Ads",
+          "amostra_ok": false,
+          "gasto": 290.03,
+          "impr": 3680.0,
+          "cliques": 18.0,
+          "leads": 7,
+          "mqls": 1,
+          "cpm": 78.81,
+          "ctr": 0.0049,
+          "cpc": 16.11,
+          "convf": 0.3889,
+          "cpl": 41.43,
+          "txmql": 0.1429,
+          "cpmql": 290.03,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD06_vid_BTB_26-11_Auricelio",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
+          "conjunto": "AUTO | Advantage",
+          "amostra_ok": false,
+          "gasto": 944.38,
+          "impr": 5889.0,
+          "cliques": 57.0,
+          "leads": 13,
+          "mqls": 1,
+          "cpm": 160.36,
+          "ctr": 0.0097,
+          "cpc": 16.57,
+          "convf": 0.2281,
+          "cpl": 72.64,
+          "txmql": 0.0769,
+          "cpmql": 944.38,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        }
+      ],
+      "piores_anuncios": [
+        {
+          "nome": "AD10_BTB_26-11_Marcelo",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+          "conjunto": "AUTO | Advantage | Mix Ads",
+          "amostra_ok": false,
+          "gasto": 104.59,
+          "impr": 1107.0,
+          "cliques": 8.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpm": 94.48,
+          "ctr": 0.0072,
+          "cpc": 13.07,
+          "convf": 0.0,
+          "cpl": null,
+          "txmql": null,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD06_vid_BTB_26-11_Auricelio",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+          "conjunto": "01 | AUTO | Advantage",
+          "amostra_ok": false,
+          "gasto": 109.78,
+          "impr": 646.0,
+          "cliques": 4.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpm": 169.93,
+          "ctr": 0.0062,
+          "cpc": 27.44,
+          "convf": 0.0,
+          "cpl": null,
+          "txmql": null,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD13_BTB_26-11_Marcelo",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+          "conjunto": "AUTO | Advantage | Mix Ads",
+          "amostra_ok": false,
+          "gasto": 140.04,
+          "impr": 960.0,
+          "cliques": 14.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpm": 145.87,
+          "ctr": 0.0146,
+          "cpc": 10.0,
+          "convf": 0.0714,
+          "cpl": 140.04,
+          "txmql": 0.0,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD14_BTB_26-11_Marcelo",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+          "conjunto": "AUTO | Advantage | Mix Ads",
+          "amostra_ok": false,
+          "gasto": 208.71,
+          "impr": 1914.0,
+          "cliques": 22.0,
+          "leads": 2,
+          "mqls": 0,
+          "cpm": 109.04,
+          "ctr": 0.0115,
+          "cpc": 9.49,
+          "convf": 0.0909,
+          "cpl": 104.35,
+          "txmql": 0.0,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        {
+          "nome": "AD04_BTB_26-11_Auricelio",
+          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
+          "conjunto": "AUTO | Advantage | AD04-nov",
+          "amostra_ok": false,
+          "gasto": 148.44,
+          "impr": 1645.0,
+          "cliques": 16.0,
+          "leads": 3,
+          "mqls": 0,
+          "cpm": 90.24,
+          "ctr": 0.0097,
+          "cpc": 9.28,
+          "convf": 0.1875,
+          "cpl": 49.48,
+          "txmql": 0.0,
+          "cpmql": null,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        }
+      ],
+      "nota_saude": {
+        "nota": 10.0,
+        "provisoria": true,
+        "classificacao": "Excelente",
+        "motivo": "Nota provisória: sem dados suficientes para conversao_pagina, vendas, consistencia.",
+        "subnotas": {
+          "aquisicao": 10.0,
+          "conversao_pagina": null,
+          "qualificacao": 10.0,
+          "vendas": null,
+          "consistencia": null,
+          "confiabilidade_dados": 10.0
+        }
+      },
+      "whatsapp_numeros": {
+        "periodo_label": "30 dias",
+        "periodo_range": "02/11/2026 a 01/12/2026",
+        "gasto": "R$ 9.005,21",
+        "cpm": "R$ 81,74",
+        "ctr": "0,9%",
+        "connect_rate": "Não disponível",
+        "conv_lp": "Não disponível",
+        "leads": "282",
+        "cpl": "R$ 31,93",
+        "mqls": "56",
+        "cpa_cpmql": "R$ 160,81",
+        "vendas": "Não disponível",
+        "faturamento": "Não disponível",
+        "cac": "Não disponível",
+        "roas": "Não disponível",
+        "ticket_medio": "Não disponível",
+        "saude_funil": "10.0/10 — Excelente (provisória)"
+      },
+      "comparativo_periodo_anterior": {
+        "range": {
+          "de": "2026-10-03",
+          "ate": "2026-11-01"
+        },
+        "metodo": "período imediatamente anterior, mesma duração",
+        "total": {
+          "gasto": 9022.7,
+          "impr": 168064.0,
+          "cliques": 7884.0,
+          "leads": 227,
+          "mqls": 62,
+          "cpm": 53.69,
+          "ctr": 0.0469,
+          "cpc": 1.14,
+          "convf": 0.0288,
+          "cpl": 39.75,
+          "txmql": 0.2731,
+          "cpmql": 145.53,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        "variacao": {
+          "gasto": {
+            "atual": 9005.207026200002,
+            "anterior": 9022.699008400003,
+            "delta_abs": -17.492,
+            "delta_pct": -0.0019,
+            "delta_pp": null,
+            "direcao": "melhorou",
+            "material": false
+          },
+          "impr": {
+            "atual": 110166.0,
+            "anterior": 168064.0,
+            "delta_abs": -57898.0,
+            "delta_pct": -0.3445,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          },
+          "cliques": {
+            "atual": 937.0,
+            "anterior": 7884.0,
+            "delta_abs": -6947.0,
+            "delta_pct": -0.8812,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          },
+          "leads": {
+            "atual": 282,
+            "anterior": 227,
+            "delta_abs": 55,
+            "delta_pct": 0.2423,
+            "delta_pp": null,
+            "direcao": "melhorou",
+            "material": true
+          },
+          "mqls": {
+            "atual": 56,
+            "anterior": 62,
+            "delta_abs": -6,
+            "delta_pct": -0.0968,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": false
+          },
+          "cpm": {
+            "atual": 81.74216206633628,
+            "anterior": 53.686089872905576,
+            "delta_abs": 28.0561,
+            "delta_pct": 0.5226,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          },
+          "ctr": {
+            "atual": 0.008505346477134506,
+            "anterior": 0.04691070068545316,
+            "delta_abs": -0.0384,
+            "delta_pct": -0.8187,
+            "delta_pp": -3.84,
+            "direcao": "piorou",
+            "material": true
+          },
+          "cpc": {
+            "atual": 9.610679857203843,
+            "anterior": 1.1444316347539323,
+            "delta_abs": 8.4662,
+            "delta_pct": 7.3978,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          },
+          "cpl": {
+            "atual": 31.933358248936177,
+            "anterior": 39.74757272422909,
+            "delta_abs": -7.8142,
+            "delta_pct": -0.1966,
+            "delta_pp": null,
+            "direcao": "melhorou",
+            "material": true
+          },
+          "convf": {
+            "atual": 0.30096051227321235,
+            "anterior": 0.028792491121258243,
+            "delta_abs": 0.2722,
+            "delta_pct": 9.4527,
+            "delta_pp": 27.22,
+            "direcao": "melhorou",
+            "material": true
+          },
+          "txmql": {
+            "atual": 0.19858156028368795,
+            "anterior": 0.27312775330396477,
+            "delta_abs": -0.0745,
+            "delta_pct": -0.2729,
+            "delta_pp": -7.45,
+            "direcao": "piorou",
+            "material": true
+          },
+          "cpmql": {
+            "atual": 160.80726832500002,
+            "anterior": 145.52740336129037,
+            "delta_abs": 15.2799,
+            "delta_pct": 0.105,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          }
+        }
+      },
+      "criativos_consolidado": [
+        {
+          "anuncio": "AD002_VIDEO_BTBExp-CAP",
+          "n_estruturas": 5,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
+              "conjunto": "01 | AUTO | Advantage | Mix Ads"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
+              "conjunto": "03 | AUTO | Advantage | Mix Ads"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-10 | CostCap | 1-1-X | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
+              "conjunto": "02 | AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 3114.32,
+          "impr": 54786.0,
+          "cliques": 443.0,
+          "leads": 96,
+          "mqls": 11,
+          "cpmql": 283.12,
+          "txmql": 0.1146,
+          "melhor_estrutura": {
+            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
+            "conjunto": "01 | AUTO | Advantage | Mix Ads",
+            "cpmql": 23.59
+          },
+          "pior_estrutura": {
+            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+            "conjunto": "AUTO | Advantage | Mix Ads",
+            "cpmql": 298.89
+          }
+        },
+        {
+          "anuncio": "AD07_vid_BTB_26-11_Auricelio",
+          "n_estruturas": 7,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
+              "conjunto": "AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+              "conjunto": "03 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+              "conjunto": "02 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+              "conjunto": "01 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
+              "conjunto": "01 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
+              "conjunto": "03 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
+              "conjunto": "02 | AUTO | Advantage"
+            }
+          ],
+          "gasto": 3002.42,
+          "impr": 32084.0,
+          "cliques": 267.0,
+          "leads": 93,
+          "mqls": 20,
+          "cpmql": 150.12,
+          "txmql": 0.2151,
+          "melhor_estrutura": {
+            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+            "conjunto": "03 | AUTO | Advantage",
+            "cpmql": 121.03
+          },
+          "pior_estrutura": {
+            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+            "conjunto": "01 | AUTO | Advantage",
+            "cpmql": 160.68
+          }
+        },
+        {
+          "anuncio": "AD06_vid_BTB_26-11_Auricelio",
+          "n_estruturas": 6,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
+              "conjunto": "AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+              "conjunto": "01 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+              "conjunto": "03 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
+              "conjunto": "02 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
+              "conjunto": "03 | AUTO | Advantage"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
+              "conjunto": "02 | AUTO | Advantage"
+            }
+          ],
+          "gasto": 1100.48,
+          "impr": 6859.0,
+          "cliques": 61.0,
+          "leads": 13,
+          "mqls": 1,
+          "cpmql": 1100.48,
+          "txmql": 0.0769,
+          "melhor_estrutura": {
+            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
+            "conjunto": "AUTO | Advantage",
+            "cpmql": 944.38
+          },
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD04_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 286.24,
+          "impr": 2789.0,
+          "cliques": 36.0,
+          "leads": 3,
+          "mqls": 1,
+          "cpmql": 286.24,
+          "txmql": 0.3333,
+          "melhor_estrutura": {
+            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+            "conjunto": "AUTO | Advantage | Mix Ads",
+            "cpmql": 286.24
+          },
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD14_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 208.71,
+          "impr": 1914.0,
+          "cliques": 22.0,
+          "leads": 2,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD21_img_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 160.98,
+          "impr": 1598.0,
+          "cliques": 22.0,
+          "leads": 4,
+          "mqls": 1,
+          "cpmql": 160.98,
+          "txmql": 0.25,
+          "melhor_estrutura": {
+            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
+            "conjunto": "AUTO | Advantage | Mix Ads",
+            "cpmql": 160.98
+          },
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD04_BTB_26-11_Auricelio",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
+              "conjunto": "AUTO | Advantage | AD04-nov"
+            }
+          ],
+          "gasto": 148.44,
+          "impr": 1645.0,
+          "cliques": 16.0,
+          "leads": 3,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD13_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 140.04,
+          "impr": 960.0,
+          "cliques": 14.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD10_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 104.59,
+          "impr": 1107.0,
+          "cliques": 8.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD05_vid_BTB_26-11_Auricelio",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
+              "conjunto": "AUTO | Advantage"
+            }
+          ],
+          "gasto": 98.78,
+          "impr": 1053.0,
+          "cliques": 7.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD15_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 96.47,
+          "impr": 913.0,
+          "cliques": 8.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD03_BTB_26-11_Auricelio",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
+              "conjunto": "AUTO | Advantage | AD03-nov"
+            }
+          ],
+          "gasto": 86.64,
+          "impr": 557.0,
+          "cliques": 7.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD02_BTB_26-11_Auricelio",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
+              "conjunto": "AUTO | Advantage | AD02-nov"
+            }
+          ],
+          "gasto": 82.57,
+          "impr": 599.0,
+          "cliques": 3.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD17_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 68.33,
+          "impr": 525.0,
+          "cliques": 8.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD08_vid_BTB_26-11_Auricelio",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
+              "conjunto": "AUTO | Advantage"
+            }
+          ],
+          "gasto": 60.65,
+          "impr": 537.0,
+          "cliques": 3.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD18_img_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 55.36,
+          "impr": 839.0,
+          "cliques": 3.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD19_img_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 42.79,
+          "impr": 286.0,
+          "cliques": 5.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD20_img_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 39.58,
+          "impr": 472.0,
+          "cliques": 0.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD12_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 34.06,
+          "impr": 191.0,
+          "cliques": 2.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD05_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 21.07,
+          "impr": 74.0,
+          "cliques": 0.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD03_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 17.89,
+          "impr": 21.0,
+          "cliques": 0.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD01_BTB_26-11_Marcelo",
+          "n_estruturas": 2,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            },
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-10 | CostCap | 1-1-X | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 15.72,
+          "impr": 197.0,
+          "cliques": 1.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD02_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 8.35,
+          "impr": 26.0,
+          "cliques": 0.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD22_img_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 7.41,
+          "impr": 101.0,
+          "cliques": 1.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": 0.0,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        },
+        {
+          "anuncio": "AD16_BTB_26-11_Marcelo",
+          "n_estruturas": 1,
+          "estruturas": [
+            {
+              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
+              "conjunto": "AUTO | Advantage | Mix Ads"
+            }
+          ],
+          "gasto": 3.31,
+          "impr": 33.0,
+          "cliques": 0.0,
+          "leads": 0,
+          "mqls": 0,
+          "cpmql": null,
+          "txmql": null,
+          "melhor_estrutura": null,
+          "pior_estrutura": null
+        }
+      ]
+    },
+    "mes": {
+      "de": "2026-12-01",
+      "ate": "2026-12-01",
+      "total": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "leads": 0,
+        "mqls": 0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "convf": null,
+        "cpl": null,
+        "txmql": null,
+        "cpmql": null,
+        "checkins": null,
+        "txcheckin": null,
+        "cpcin": null,
+        "presencas": null,
+        "txpres": null,
+        "cpp": null,
+        "vendas": null,
+        "txvenda": null,
+        "fat": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "campanhas": [],
+      "top_anuncios": [],
+      "piores_anuncios": [],
+      "nota_saude": {
+        "nota": 0.0,
+        "provisoria": true,
+        "classificacao": "Crítico grave",
+        "motivo": "Nota provisória: sem dados suficientes para aquisicao, conversao_pagina, qualificacao, vendas, consistencia.",
+        "subnotas": {
+          "aquisicao": null,
+          "conversao_pagina": null,
+          "qualificacao": null,
+          "vendas": null,
+          "consistencia": null,
+          "confiabilidade_dados": 0.0
+        }
+      },
+      "whatsapp_numeros": {
+        "periodo_label": "Este mês",
+        "periodo_range": "01/12/2026 a 01/12/2026",
+        "gasto": "R$ 0,00",
+        "cpm": "—",
+        "ctr": "—",
+        "connect_rate": "Não disponível",
+        "conv_lp": "Não disponível",
+        "leads": "0",
+        "cpl": "—",
+        "mqls": "0",
+        "cpa_cpmql": "—",
+        "vendas": "Não disponível",
+        "faturamento": "Não disponível",
+        "cac": "Não disponível",
+        "roas": "Não disponível",
+        "ticket_medio": "Não disponível",
+        "saude_funil": "0.0/10 — Crítico grave (provisória)"
+      },
+      "comparativo_periodo_anterior": {
+        "range": {
+          "de": "2026-11-01",
+          "ate": "2026-11-01"
+        },
+        "metodo": "mesmo intervalo de dias (1–1) do mês anterior",
+        "total": {
+          "gasto": 741.87,
+          "impr": 10658.0,
+          "cliques": 104.0,
+          "leads": 34,
+          "mqls": 8,
+          "cpm": 69.61,
+          "ctr": 0.0098,
+          "cpc": 7.13,
+          "convf": 0.3269,
+          "cpl": 21.82,
+          "txmql": 0.2353,
+          "cpmql": 92.73,
+          "checkins": null,
+          "txcheckin": null,
+          "cpcin": null,
+          "presencas": null,
+          "txpres": null,
+          "cpp": null,
+          "vendas": null,
+          "txvenda": null,
+          "fat": null,
+          "cac": null,
+          "roas": null,
+          "ticket": null
+        },
+        "variacao": {
+          "gasto": {
+            "atual": 0.0,
+            "anterior": 741.8671722,
+            "delta_abs": -741.8672,
+            "delta_pct": -1.0,
+            "delta_pp": null,
+            "direcao": "melhorou",
+            "material": true
+          },
+          "impr": {
+            "atual": 0.0,
+            "anterior": 10658.0,
+            "delta_abs": -10658.0,
+            "delta_pct": -1.0,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          },
+          "cliques": {
+            "atual": 0.0,
+            "anterior": 104.0,
+            "delta_abs": -104.0,
+            "delta_pct": -1.0,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          },
+          "leads": {
+            "atual": 0,
+            "anterior": 34,
+            "delta_abs": -34,
+            "delta_pct": -1.0,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          },
+          "mqls": {
+            "atual": 0,
+            "anterior": 8,
+            "delta_abs": -8,
+            "delta_pct": -1.0,
+            "delta_pp": null,
+            "direcao": "piorou",
+            "material": true
+          },
+          "cpm": {
+            "atual": null,
+            "anterior": 69.60660275849128,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "ctr": {
+            "atual": null,
+            "anterior": 0.009757928316757366,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "cpc": {
+            "atual": null,
+            "anterior": 7.133338194230769,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "cpl": {
+            "atual": null,
+            "anterior": 21.81962271176471,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "convf": {
+            "atual": null,
+            "anterior": 0.3269230769230769,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "txmql": {
+            "atual": null,
+            "anterior": 0.23529411764705882,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          },
+          "cpmql": {
+            "atual": null,
+            "anterior": 92.733396525,
+            "delta_abs": null,
+            "delta_pct": null,
+            "delta_pp": null,
+            "direcao": "sem_dado",
+            "material": false
+          }
+        }
+      },
+      "criativos_consolidado": []
+    },
+    "mespass": {
       "de": "2026-11-01",
       "ate": "2026-11-30",
       "total": {
@@ -1921,7 +3659,7 @@
         }
       },
       "whatsapp_numeros": {
-        "periodo_label": "30 dias",
+        "periodo_label": "Mês passado",
         "periodo_range": "01/11/2026 a 30/11/2026",
         "gasto": "R$ 9.747,07",
         "cpm": "R$ 80,67",
@@ -1941,10 +3679,10 @@
       },
       "comparativo_periodo_anterior": {
         "range": {
-          "de": "2026-10-02",
+          "de": "2026-10-01",
           "ate": "2026-10-31"
         },
-        "metodo": "período imediatamente anterior, mesma duração",
+        "metodo": "mês retrasado completo",
         "total": {
           "gasto": 8455.44,
           "impr": 158775.0,
@@ -2646,3776 +4384,6 @@
           ],
           "gasto": 3.54,
           "impr": 40.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        }
-      ]
-    },
-    "mes": {
-      "de": "2026-11-01",
-      "ate": "2026-11-30",
-      "total": {
-        "gasto": 9747.07,
-        "impr": 120824.0,
-        "cliques": 1041.0,
-        "leads": 316,
-        "mqls": 64,
-        "cpm": 80.67,
-        "ctr": 0.0086,
-        "cpc": 9.36,
-        "convf": 0.3036,
-        "cpl": 30.85,
-        "txmql": 0.2025,
-        "cpmql": 152.3,
-        "checkins": null,
-        "txcheckin": null,
-        "cpcin": null,
-        "presencas": null,
-        "txpres": null,
-        "cpp": null,
-        "vendas": null,
-        "txvenda": null,
-        "fat": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "campanhas": [
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-          "gasto": 3362.3,
-          "impr": 57888.0,
-          "cliques": 518.0,
-          "leads": 110,
-          "mqls": 14,
-          "cpm": 58.08,
-          "ctr": 0.0089,
-          "cpc": 6.49,
-          "convf": 0.2124,
-          "cpl": 30.57,
-          "txmql": 0.1273,
-          "cpmql": 240.16,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-          "gasto": 2736.93,
-          "impr": 27123.0,
-          "cliques": 239.0,
-          "leads": 72,
-          "mqls": 13,
-          "cpm": 100.91,
-          "ctr": 0.0088,
-          "cpc": 11.45,
-          "convf": 0.3013,
-          "cpl": 38.01,
-          "txmql": 0.1806,
-          "cpmql": 210.53,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-          "gasto": 1532.56,
-          "impr": 14275.0,
-          "cliques": 111.0,
-          "leads": 41,
-          "mqls": 11,
-          "cpm": 107.36,
-          "ctr": 0.0078,
-          "cpc": 13.81,
-          "convf": 0.3694,
-          "cpl": 37.38,
-          "txmql": 0.2683,
-          "cpmql": 139.32,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-          "gasto": 841.9,
-          "impr": 7683.0,
-          "cliques": 79.0,
-          "leads": 9,
-          "mqls": 1,
-          "cpm": 109.58,
-          "ctr": 0.0103,
-          "cpc": 10.66,
-          "convf": 0.1139,
-          "cpl": 93.54,
-          "txmql": 0.1111,
-          "cpmql": 841.9,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
-          "gasto": 385.76,
-          "impr": 5251.0,
-          "cliques": 25.0,
-          "leads": 9,
-          "mqls": 2,
-          "cpm": 73.46,
-          "ctr": 0.0048,
-          "cpc": 15.43,
-          "convf": 0.36,
-          "cpl": 42.86,
-          "txmql": 0.2222,
-          "cpmql": 192.88,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-          "gasto": 317.64,
-          "impr": 2801.0,
-          "cliques": 26.0,
-          "leads": 4,
-          "mqls": 0,
-          "cpm": 113.4,
-          "ctr": 0.0093,
-          "cpc": 12.22,
-          "convf": 0.1538,
-          "cpl": 79.41,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
-          "gasto": 306.12,
-          "impr": 3296.0,
-          "cliques": 31.0,
-          "leads": 5,
-          "mqls": 1,
-          "cpm": 92.87,
-          "ctr": 0.0094,
-          "cpc": 9.87,
-          "convf": 0.1613,
-          "cpl": 61.22,
-          "txmql": 0.2,
-          "cpmql": 306.12,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
-          "gasto": 225.21,
-          "impr": 2119.0,
-          "cliques": 11.0,
-          "leads": 2,
-          "mqls": 0,
-          "cpm": 106.28,
-          "ctr": 0.0052,
-          "cpc": 20.47,
-          "convf": 0.1818,
-          "cpl": 112.61,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-10 | CostCap | 1-1-X | Marcelo",
-          "gasto": 38.66,
-          "impr": 388.0,
-          "cliques": 1.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpm": 99.64,
-          "ctr": 0.0026,
-          "cpc": 38.66,
-          "convf": 1.0,
-          "cpl": 38.66,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-          "gasto": 0.0,
-          "impr": 0.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": null,
-          "ctr": null,
-          "cpc": null,
-          "convf": null,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "(sem campanha)",
-          "gasto": 0.0,
-          "impr": 0.0,
-          "cliques": 0.0,
-          "leads": 63,
-          "mqls": 22,
-          "cpm": null,
-          "ctr": null,
-          "cpc": null,
-          "convf": null,
-          "cpl": 0.0,
-          "txmql": 0.3492,
-          "cpmql": 0.0,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        }
-      ],
-      "top_anuncios": [
-        {
-          "nome": "AD002_VIDEO_BTBExp-CAP",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": true,
-          "gasto": 3012.58,
-          "impr": 54777.0,
-          "cliques": 481.0,
-          "leads": 107,
-          "mqls": 13,
-          "cpm": 55.0,
-          "ctr": 0.0088,
-          "cpc": 6.26,
-          "convf": 0.2225,
-          "cpl": 28.15,
-          "txmql": 0.1215,
-          "cpmql": 231.74,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD07_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-          "conjunto": "AUTO | Advantage",
-          "amostra_ok": true,
-          "gasto": 1504.48,
-          "impr": 17913.0,
-          "cliques": 161.0,
-          "leads": 54,
-          "mqls": 11,
-          "cpm": 83.99,
-          "ctr": 0.009,
-          "cpc": 9.34,
-          "convf": 0.3354,
-          "cpl": 27.86,
-          "txmql": 0.2037,
-          "cpmql": 136.77,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD07_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-          "conjunto": "03 | AUTO | Advantage",
-          "amostra_ok": true,
-          "gasto": 847.19,
-          "impr": 8376.0,
-          "cliques": 55.0,
-          "leads": 21,
-          "mqls": 7,
-          "cpm": 101.15,
-          "ctr": 0.0066,
-          "cpc": 15.4,
-          "convf": 0.3818,
-          "cpl": 40.34,
-          "txmql": 0.3333,
-          "cpmql": 121.03,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD07_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-          "conjunto": "02 | AUTO | Advantage",
-          "amostra_ok": false,
-          "gasto": 246.03,
-          "impr": 2090.0,
-          "cliques": 14.0,
-          "leads": 7,
-          "mqls": 2,
-          "cpm": 117.72,
-          "ctr": 0.0067,
-          "cpc": 17.57,
-          "convf": 0.5,
-          "cpl": 35.15,
-          "txmql": 0.2857,
-          "cpmql": 123.01,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD07_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-          "conjunto": "01 | AUTO | Advantage",
-          "amostra_ok": false,
-          "gasto": 321.35,
-          "impr": 3087.0,
-          "cliques": 38.0,
-          "leads": 13,
-          "mqls": 2,
-          "cpm": 104.1,
-          "ctr": 0.0123,
-          "cpc": 8.46,
-          "convf": 0.3421,
-          "cpl": 24.72,
-          "txmql": 0.1538,
-          "cpmql": 160.68,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD06_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-          "conjunto": "AUTO | Advantage",
-          "amostra_ok": false,
-          "gasto": 1011.7,
-          "impr": 6645.0,
-          "cliques": 61.0,
-          "leads": 14,
-          "mqls": 2,
-          "cpm": 152.25,
-          "ctr": 0.0092,
-          "cpc": 16.59,
-          "convf": 0.2295,
-          "cpl": 72.26,
-          "txmql": 0.1429,
-          "cpmql": 505.85,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD002_VIDEO_BTBExp-CAP",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
-          "conjunto": "01 | AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 23.59,
-          "impr": 328.0,
-          "cliques": 1.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpm": 71.93,
-          "ctr": 0.003,
-          "cpc": 23.59,
-          "convf": 1.0,
-          "cpl": 23.59,
-          "txmql": 1.0,
-          "cpmql": 23.59,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD21_img_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 160.98,
-          "impr": 1598.0,
-          "cliques": 22.0,
-          "leads": 4,
-          "mqls": 1,
-          "cpm": 100.74,
-          "ctr": 0.0138,
-          "cpc": 7.32,
-          "convf": 0.1818,
-          "cpl": 40.24,
-          "txmql": 0.25,
-          "cpmql": 160.98,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD04_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 286.63,
-          "impr": 2791.0,
-          "cliques": 36.0,
-          "leads": 3,
-          "mqls": 1,
-          "cpm": 102.7,
-          "ctr": 0.0129,
-          "cpc": 7.96,
-          "convf": 0.0833,
-          "cpl": 95.54,
-          "txmql": 0.3333,
-          "cpmql": 286.63,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD002_VIDEO_BTBExp-CAP",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
-          "conjunto": "03 | AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 290.03,
-          "impr": 3680.0,
-          "cliques": 18.0,
-          "leads": 7,
-          "mqls": 1,
-          "cpm": 78.81,
-          "ctr": 0.0049,
-          "cpc": 16.11,
-          "convf": 0.3889,
-          "cpl": 41.43,
-          "txmql": 0.1429,
-          "cpmql": 290.03,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        }
-      ],
-      "piores_anuncios": [
-        {
-          "nome": "AD10_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 123.67,
-          "impr": 1375.0,
-          "cliques": 10.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 89.94,
-          "ctr": 0.0073,
-          "cpc": 12.37,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD06_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-          "conjunto": "01 | AUTO | Advantage",
-          "amostra_ok": false,
-          "gasto": 109.78,
-          "impr": 646.0,
-          "cliques": 4.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 169.93,
-          "ctr": 0.0062,
-          "cpc": 27.44,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD13_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 141.32,
-          "impr": 976.0,
-          "cliques": 14.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpm": 144.8,
-          "ctr": 0.0143,
-          "cpc": 10.09,
-          "convf": 0.0714,
-          "cpl": 141.32,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD15_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 108.92,
-          "impr": 1093.0,
-          "cliques": 11.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpm": 99.66,
-          "ctr": 0.0101,
-          "cpc": 9.9,
-          "convf": 0.0909,
-          "cpl": 108.92,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD05_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-          "conjunto": "AUTO | Advantage",
-          "amostra_ok": false,
-          "gasto": 158.82,
-          "impr": 2009.0,
-          "cliques": 14.0,
-          "leads": 3,
-          "mqls": 0,
-          "cpm": 79.05,
-          "ctr": 0.007,
-          "cpc": 11.34,
-          "convf": 0.2143,
-          "cpl": 52.94,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD04_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-          "conjunto": "AUTO | Advantage | AD04-nov",
-          "amostra_ok": false,
-          "gasto": 148.44,
-          "impr": 1645.0,
-          "cliques": 16.0,
-          "leads": 3,
-          "mqls": 0,
-          "cpm": 90.24,
-          "ctr": 0.0097,
-          "cpc": 9.28,
-          "convf": 0.1875,
-          "cpl": 49.48,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD14_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 328.66,
-          "impr": 3151.0,
-          "cliques": 32.0,
-          "leads": 6,
-          "mqls": 1,
-          "cpm": 104.3,
-          "ctr": 0.0102,
-          "cpc": 10.27,
-          "convf": 0.1875,
-          "cpl": 54.78,
-          "txmql": 0.1667,
-          "cpmql": 328.66,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        }
-      ],
-      "nota_saude": {
-        "nota": 10.0,
-        "provisoria": true,
-        "classificacao": "Excelente",
-        "motivo": "Nota provisória: sem dados suficientes para conversao_pagina, vendas, consistencia.",
-        "subnotas": {
-          "aquisicao": 10.0,
-          "conversao_pagina": null,
-          "qualificacao": 10.0,
-          "vendas": null,
-          "consistencia": null,
-          "confiabilidade_dados": 10.0
-        }
-      },
-      "whatsapp_numeros": {
-        "periodo_label": "Este mês",
-        "periodo_range": "01/11/2026 a 30/11/2026",
-        "gasto": "R$ 9.747,07",
-        "cpm": "R$ 80,67",
-        "ctr": "0,9%",
-        "connect_rate": "Não disponível",
-        "conv_lp": "Não disponível",
-        "leads": "316",
-        "cpl": "R$ 30,85",
-        "mqls": "64",
-        "cpa_cpmql": "R$ 152,30",
-        "vendas": "Não disponível",
-        "faturamento": "Não disponível",
-        "cac": "Não disponível",
-        "roas": "Não disponível",
-        "ticket_medio": "Não disponível",
-        "saude_funil": "10.0/10 — Excelente (provisória)"
-      },
-      "comparativo_periodo_anterior": {
-        "range": {
-          "de": "2026-10-01",
-          "ate": "2026-10-30"
-        },
-        "metodo": "mesmo intervalo de dias (1–30) do mês anterior",
-        "total": {
-          "gasto": 8092.12,
-          "impr": 153497.0,
-          "cliques": 7743.0,
-          "leads": 180,
-          "mqls": 50,
-          "cpm": 52.72,
-          "ctr": 0.0504,
-          "cpc": 1.05,
-          "convf": 0.0232,
-          "cpl": 44.96,
-          "txmql": 0.2778,
-          "cpmql": 161.84,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        "variacao": {
-          "gasto": {
-            "atual": 9747.074198400001,
-            "anterior": 8092.118727000001,
-            "delta_abs": 1654.9555,
-            "delta_pct": 0.2045,
-            "delta_pp": null,
-            "direcao": "piorou",
-            "material": true
-          },
-          "impr": {
-            "atual": 120824.0,
-            "anterior": 153497.0,
-            "delta_abs": -32673.0,
-            "delta_pct": -0.2129,
-            "delta_pp": null,
-            "direcao": "piorou",
-            "material": true
-          },
-          "cliques": {
-            "atual": 1041.0,
-            "anterior": 7743.0,
-            "delta_abs": -6702.0,
-            "delta_pct": -0.8656,
-            "delta_pp": null,
-            "direcao": "piorou",
-            "material": true
-          },
-          "leads": {
-            "atual": 316,
-            "anterior": 180,
-            "delta_abs": 136,
-            "delta_pct": 0.7556,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "mqls": {
-            "atual": 64,
-            "anterior": 50,
-            "delta_abs": 14,
-            "delta_pct": 0.28,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "cpm": {
-            "atual": 80.67167283321196,
-            "anterior": 52.718416171000094,
-            "delta_abs": 27.9533,
-            "delta_pct": 0.5302,
-            "delta_pp": null,
-            "direcao": "piorou",
-            "material": true
-          },
-          "ctr": {
-            "atual": 0.008615837912997418,
-            "anterior": 0.050443982618552805,
-            "delta_abs": -0.0418,
-            "delta_pct": -0.8292,
-            "delta_pp": -4.18,
-            "direcao": "piorou",
-            "material": true
-          },
-          "cpc": {
-            "atual": 9.363183668011528,
-            "anterior": 1.0450883025958932,
-            "delta_abs": 8.3181,
-            "delta_pct": 7.9592,
-            "delta_pp": null,
-            "direcao": "piorou",
-            "material": true
-          },
-          "cpl": {
-            "atual": 30.845171513924054,
-            "anterior": 44.956215150000006,
-            "delta_abs": -14.111,
-            "delta_pct": -0.3139,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "convf": {
-            "atual": 0.3035542747358309,
-            "anterior": 0.02324680356450988,
-            "delta_abs": 0.2803,
-            "delta_pct": 12.0579,
-            "delta_pp": 28.03,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "txmql": {
-            "atual": 0.20253164556962025,
-            "anterior": 0.2777777777777778,
-            "delta_abs": -0.0752,
-            "delta_pct": -0.2709,
-            "delta_pp": -7.52,
-            "direcao": "piorou",
-            "material": true
-          },
-          "cpmql": {
-            "atual": 152.29803435000002,
-            "anterior": 161.84237454,
-            "delta_abs": -9.5443,
-            "delta_pct": -0.059,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": false
-          }
-        }
-      },
-      "criativos_consolidado": [
-        {
-          "anuncio": "AD002_VIDEO_BTBExp-CAP",
-          "n_estruturas": 5,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
-              "conjunto": "01 | AUTO | Advantage | Mix Ads"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
-              "conjunto": "03 | AUTO | Advantage | Mix Ads"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-10 | CostCap | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
-              "conjunto": "02 | AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 3436.86,
-          "impr": 60413.0,
-          "cliques": 507.0,
-          "leads": 117,
-          "mqls": 15,
-          "cpmql": 229.12,
-          "txmql": 0.1282,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
-            "conjunto": "01 | AUTO | Advantage | Mix Ads",
-            "cpmql": 23.59
-          },
-          "pior_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-06 | Escala | AD02 |  Marcelo",
-            "conjunto": "03 | AUTO | Advantage | Mix Ads",
-            "cpmql": 290.03
-          }
-        },
-        {
-          "anuncio": "AD07_vid_BTB_26-11_Auricelio",
-          "n_estruturas": 7,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-              "conjunto": "AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-              "conjunto": "03 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-              "conjunto": "02 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-              "conjunto": "01 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
-              "conjunto": "01 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
-              "conjunto": "03 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
-              "conjunto": "02 | AUTO | Advantage"
-            }
-          ],
-          "gasto": 3106.15,
-          "impr": 33337.0,
-          "cliques": 279.0,
-          "leads": 97,
-          "mqls": 22,
-          "cpmql": 141.19,
-          "txmql": 0.2268,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-            "conjunto": "03 | AUTO | Advantage",
-            "cpmql": 121.03
-          },
-          "pior_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-            "conjunto": "01 | AUTO | Advantage",
-            "cpmql": 160.68
-          }
-        },
-        {
-          "anuncio": "AD06_vid_BTB_26-11_Auricelio",
-          "n_estruturas": 6,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-              "conjunto": "AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-              "conjunto": "01 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-              "conjunto": "03 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads | Auricelio",
-              "conjunto": "02 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
-              "conjunto": "03 | AUTO | Advantage"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | ML | Top Ads 2 | Auricelio",
-              "conjunto": "02 | AUTO | Advantage"
-            }
-          ],
-          "gasto": 1167.8,
-          "impr": 7615.0,
-          "cliques": 65.0,
-          "leads": 14,
-          "mqls": 2,
-          "cpmql": 583.9,
-          "txmql": 0.1429,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-            "conjunto": "AUTO | Advantage",
-            "cpmql": 505.85
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD14_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 328.66,
-          "impr": 3151.0,
-          "cliques": 32.0,
-          "leads": 6,
-          "mqls": 1,
-          "cpmql": 328.66,
-          "txmql": 0.1667,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-            "conjunto": "AUTO | Advantage | Mix Ads",
-            "cpmql": 328.66
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD04_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 286.63,
-          "impr": 2791.0,
-          "cliques": 36.0,
-          "leads": 3,
-          "mqls": 1,
-          "cpmql": 286.63,
-          "txmql": 0.3333,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-            "conjunto": "AUTO | Advantage | Mix Ads",
-            "cpmql": 286.63
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD21_img_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 160.98,
-          "impr": 1598.0,
-          "cliques": 22.0,
-          "leads": 4,
-          "mqls": 1,
-          "cpmql": 160.98,
-          "txmql": 0.25,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
-            "conjunto": "AUTO | Advantage | Mix Ads",
-            "cpmql": 160.98
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD05_vid_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-              "conjunto": "AUTO | Advantage"
-            }
-          ],
-          "gasto": 158.82,
-          "impr": 2009.0,
-          "cliques": 14.0,
-          "leads": 3,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD04_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD04-nov"
-            }
-          ],
-          "gasto": 148.44,
-          "impr": 1645.0,
-          "cliques": 16.0,
-          "leads": 3,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD13_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 141.32,
-          "impr": 976.0,
-          "cliques": 14.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD10_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 123.67,
-          "impr": 1375.0,
-          "cliques": 10.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD15_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 108.92,
-          "impr": 1093.0,
-          "cliques": 11.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD03_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD03-nov"
-            }
-          ],
-          "gasto": 86.64,
-          "impr": 557.0,
-          "cliques": 7.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD02_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD02-nov"
-            }
-          ],
-          "gasto": 82.57,
-          "impr": 599.0,
-          "cliques": 3.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD17_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 73.96,
-          "impr": 583.0,
-          "cliques": 8.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD08_vid_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-              "conjunto": "AUTO | Advantage"
-            }
-          ],
-          "gasto": 61.93,
-          "impr": 556.0,
-          "cliques": 3.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD12_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 61.82,
-          "impr": 465.0,
-          "cliques": 4.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD18_img_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 55.36,
-          "impr": 839.0,
-          "cliques": 3.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD19_img_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 42.79,
-          "impr": 286.0,
-          "cliques": 5.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD20_img_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 39.58,
-          "impr": 472.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD05_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 21.19,
-          "impr": 77.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD03_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 17.89,
-          "impr": 21.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD01_BTB_26-11_Marcelo",
-          "n_estruturas": 2,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-10 | CostCap | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 15.78,
-          "impr": 199.0,
-          "cliques": 1.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD02_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 8.35,
-          "impr": 26.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD22_img_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-11-04 | IMG | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 7.41,
-          "impr": 101.0,
-          "cliques": 1.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD16_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 3.54,
-          "impr": 40.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        }
-      ]
-    },
-    "mespass": {
-      "de": "2026-10-01",
-      "ate": "2026-10-31",
-      "total": {
-        "gasto": 8455.44,
-        "impr": 158775.0,
-        "cliques": 7793.0,
-        "leads": 196,
-        "mqls": 54,
-        "cpm": 53.25,
-        "ctr": 0.0491,
-        "cpc": 1.09,
-        "convf": 0.0252,
-        "cpl": 43.14,
-        "txmql": 0.2755,
-        "cpmql": 156.58,
-        "checkins": null,
-        "txcheckin": null,
-        "cpcin": null,
-        "presencas": null,
-        "txpres": null,
-        "cpp": null,
-        "vendas": null,
-        "txvenda": null,
-        "fat": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "campanhas": [
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-          "gasto": 2106.26,
-          "impr": 48177.0,
-          "cliques": 2914.0,
-          "leads": 2,
-          "mqls": 0,
-          "cpm": 43.72,
-          "ctr": 0.0605,
-          "cpc": 0.72,
-          "convf": 0.0007,
-          "cpl": 1053.13,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-          "gasto": 1768.93,
-          "impr": 36137.0,
-          "cliques": 326.0,
-          "leads": 74,
-          "mqls": 15,
-          "cpm": 48.95,
-          "ctr": 0.009,
-          "cpc": 5.43,
-          "convf": 0.227,
-          "cpl": 23.9,
-          "txmql": 0.2027,
-          "cpmql": 117.93,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio",
-          "gasto": 1585.55,
-          "impr": 28447.0,
-          "cliques": 3905.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpm": 55.74,
-          "ctr": 0.1373,
-          "cpc": 0.41,
-          "convf": 0.0003,
-          "cpl": 1585.55,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-          "gasto": 1221.45,
-          "impr": 14953.0,
-          "cliques": 161.0,
-          "leads": 20,
-          "mqls": 2,
-          "cpm": 81.69,
-          "ctr": 0.0108,
-          "cpc": 7.59,
-          "convf": 0.1242,
-          "cpl": 61.07,
-          "txmql": 0.1,
-          "cpmql": 610.72,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-          "gasto": 319.13,
-          "impr": 7759.0,
-          "cliques": 209.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 41.13,
-          "ctr": 0.0269,
-          "cpc": 1.53,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-          "gasto": 288.17,
-          "impr": 3147.0,
-          "cliques": 30.0,
-          "leads": 8,
-          "mqls": 3,
-          "cpm": 91.57,
-          "ctr": 0.0095,
-          "cpc": 9.61,
-          "convf": 0.2667,
-          "cpl": 36.02,
-          "txmql": 0.375,
-          "cpmql": 96.06,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-          "gasto": 269.07,
-          "impr": 6810.0,
-          "cliques": 92.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 39.51,
-          "ctr": 0.0135,
-          "cpc": 2.92,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-27 | Teste de Ads | BidCap | Marcelo",
-          "gasto": 233.76,
-          "impr": 3730.0,
-          "cliques": 30.0,
-          "leads": 4,
-          "mqls": 0,
-          "cpm": 62.67,
-          "ctr": 0.008,
-          "cpc": 7.79,
-          "convf": 0.1333,
-          "cpl": 58.44,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-          "gasto": 191.09,
-          "impr": 3267.0,
-          "cliques": 27.0,
-          "leads": 5,
-          "mqls": 2,
-          "cpm": 58.49,
-          "ctr": 0.0083,
-          "cpc": 7.08,
-          "convf": 0.1852,
-          "cpl": 38.22,
-          "txmql": 0.4,
-          "cpmql": 95.55,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-          "gasto": 161.45,
-          "impr": 2330.0,
-          "cliques": 18.0,
-          "leads": 6,
-          "mqls": 2,
-          "cpm": 69.29,
-          "ctr": 0.0077,
-          "cpc": 8.97,
-          "convf": 0.3333,
-          "cpl": 26.91,
-          "txmql": 0.3333,
-          "cpmql": 80.72,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-          "gasto": 104.31,
-          "impr": 2194.0,
-          "cliques": 65.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 47.55,
-          "ctr": 0.0296,
-          "cpc": 1.6,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-09-11 | BidCap",
-          "gasto": 73.95,
-          "impr": 742.0,
-          "cliques": 8.0,
-          "leads": 3,
-          "mqls": 0,
-          "cpm": 99.66,
-          "ctr": 0.0108,
-          "cpc": 9.24,
-          "convf": 0.375,
-          "cpl": 24.65,
-          "txmql": 0.0,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-07-25 | Teste de Ads",
-          "gasto": 69.57,
-          "impr": 749.0,
-          "cliques": 5.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpm": 92.88,
-          "ctr": 0.0067,
-          "cpc": 13.91,
-          "convf": 0.2,
-          "cpl": 69.57,
-          "txmql": 1.0,
-          "cpmql": 69.57,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp | E2-CAP | P2-FRIO | LEAD | CBO | 2026-08-04 | Teste de Ads",
-          "gasto": 46.18,
-          "impr": 197.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 234.43,
-          "ctr": 0.0,
-          "cpc": null,
-          "convf": null,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-09-03 | Teste de Publicos",
-          "gasto": 16.57,
-          "impr": 136.0,
-          "cliques": 3.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 121.84,
-          "ctr": 0.0221,
-          "cpc": 5.52,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "(sem campanha)",
-          "gasto": 0.0,
-          "impr": 0.0,
-          "cliques": 0.0,
-          "leads": 71,
-          "mqls": 28,
-          "cpm": null,
-          "ctr": null,
-          "cpc": null,
-          "convf": null,
-          "cpl": 0.0,
-          "txmql": 0.3944,
-          "cpmql": 0.0,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads",
-          "gasto": 0.0,
-          "impr": 0.0,
-          "cliques": 0.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpm": null,
-          "ctr": null,
-          "cpc": null,
-          "convf": null,
-          "cpl": 0.0,
-          "txmql": 1.0,
-          "cpmql": 0.0,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        }
-      ],
-      "top_anuncios": [
-        {
-          "nome": "AD002_VIDEO_BTBExp-CAP",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": true,
-          "gasto": 1688.29,
-          "impr": 34292.0,
-          "cliques": 313.0,
-          "leads": 74,
-          "mqls": 15,
-          "cpm": 49.23,
-          "ctr": 0.0091,
-          "cpc": 5.39,
-          "convf": 0.2364,
-          "cpl": 22.81,
-          "txmql": 0.2027,
-          "cpmql": 112.55,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD06_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-          "conjunto": "AUTO | Advantage",
-          "amostra_ok": false,
-          "gasto": 21.87,
-          "impr": 172.0,
-          "cliques": 3.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpm": 127.17,
-          "ctr": 0.0174,
-          "cpc": 7.29,
-          "convf": 0.3333,
-          "cpl": 21.87,
-          "txmql": 1.0,
-          "cpmql": 21.87,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD10_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 29.53,
-          "impr": 481.0,
-          "cliques": 2.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpm": 61.4,
-          "ctr": 0.0042,
-          "cpc": 14.77,
-          "convf": 0.5,
-          "cpl": 29.53,
-          "txmql": 1.0,
-          "cpmql": 29.53,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD02_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-          "conjunto": "AUTO | Advantage | AD02-nov",
-          "amostra_ok": false,
-          "gasto": 42.6,
-          "impr": 444.0,
-          "cliques": 5.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpm": 95.94,
-          "ctr": 0.0113,
-          "cpc": 8.52,
-          "convf": 0.2,
-          "cpl": 42.6,
-          "txmql": 1.0,
-          "cpmql": 42.6,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD12_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-          "conjunto": "AUTO | Advantage | Mix Ads",
-          "amostra_ok": false,
-          "gasto": 42.86,
-          "impr": 570.0,
-          "cliques": 5.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpm": 75.19,
-          "ctr": 0.0088,
-          "cpc": 8.57,
-          "convf": 0.2,
-          "cpl": 42.86,
-          "txmql": 1.0,
-          "cpmql": 42.86,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD001_VIDEO_BTBExp-CAP",
-          "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-07-25 | Teste de Ads",
-          "conjunto": "AUTO | Advantage | AD01",
-          "amostra_ok": false,
-          "gasto": 48.22,
-          "impr": 588.0,
-          "cliques": 5.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpm": 82.01,
-          "ctr": 0.0085,
-          "cpc": 9.64,
-          "convf": 0.2,
-          "cpl": 48.22,
-          "txmql": 1.0,
-          "cpmql": 48.22,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD04_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-          "conjunto": "AUTO | Advantage | AD04-nov",
-          "amostra_ok": false,
-          "gasto": 60.57,
-          "impr": 838.0,
-          "cliques": 7.0,
-          "leads": 5,
-          "mqls": 1,
-          "cpm": 72.28,
-          "ctr": 0.0084,
-          "cpc": 8.65,
-          "convf": 0.7143,
-          "cpl": 12.11,
-          "txmql": 0.2,
-          "cpmql": 60.57,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD03_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-          "conjunto": "AUTO | Advantage | AD03-nov",
-          "amostra_ok": false,
-          "gasto": 66.03,
-          "impr": 628.0,
-          "cliques": 4.0,
-          "leads": 2,
-          "mqls": 1,
-          "cpm": 105.14,
-          "ctr": 0.0064,
-          "cpc": 16.51,
-          "convf": 0.5,
-          "cpl": 33.02,
-          "txmql": 0.5,
-          "cpmql": 66.03,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD07_vid_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-          "conjunto": "AUTO | Advantage",
-          "amostra_ok": false,
-          "gasto": 145.51,
-          "impr": 2660.0,
-          "cliques": 21.0,
-          "leads": 3,
-          "mqls": 1,
-          "cpm": 54.7,
-          "ctr": 0.0079,
-          "cpc": 6.93,
-          "convf": 0.1429,
-          "cpl": 48.5,
-          "txmql": 0.3333,
-          "cpmql": 145.51,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD05_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-          "conjunto": "AUTO | Advantage | AD05-nov",
-          "amostra_ok": false,
-          "gasto": 240.35,
-          "impr": 2410.0,
-          "cliques": 17.0,
-          "leads": 6,
-          "mqls": 1,
-          "cpm": 99.73,
-          "ctr": 0.0071,
-          "cpc": 14.14,
-          "convf": 0.3529,
-          "cpl": 40.06,
-          "txmql": 0.1667,
-          "cpmql": 240.35,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        }
-      ],
-      "piores_anuncios": [
-        {
-          "nome": "AD01_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-          "conjunto": "AUTO | Interesses | ad01",
-          "amostra_ok": false,
-          "gasto": 240.11,
-          "impr": 5824.0,
-          "cliques": 366.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 41.23,
-          "ctr": 0.0628,
-          "cpc": 0.66,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD07_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-          "conjunto": "AUTO | Interesses | ad07",
-          "amostra_ok": false,
-          "gasto": 228.69,
-          "impr": 2940.0,
-          "cliques": 172.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 77.79,
-          "ctr": 0.0585,
-          "cpc": 1.33,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD04_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-          "conjunto": "AUTO | Interesses | ad04",
-          "amostra_ok": false,
-          "gasto": 214.96,
-          "impr": 6318.0,
-          "cliques": 357.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 34.02,
-          "ctr": 0.0565,
-          "cpc": 0.6,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD03_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-          "conjunto": "AUTO | Interesses | ad03",
-          "amostra_ok": false,
-          "gasto": 249.36,
-          "impr": 4812.0,
-          "cliques": 311.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 51.82,
-          "ctr": 0.0646,
-          "cpc": 0.8,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD05_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-          "conjunto": "AUTO | Interesses | ad05",
-          "amostra_ok": false,
-          "gasto": 246.94,
-          "impr": 5192.0,
-          "cliques": 492.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 47.56,
-          "ctr": 0.0948,
-          "cpc": 0.5,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD08_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-          "conjunto": "AUTO | Interesses | ad08",
-          "amostra_ok": false,
-          "gasto": 232.93,
-          "impr": 3370.0,
-          "cliques": 219.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 69.12,
-          "ctr": 0.065,
-          "cpc": 1.06,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD09_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-          "conjunto": "AUTO | Interesses | ad09",
-          "amostra_ok": false,
-          "gasto": 234.14,
-          "impr": 10391.0,
-          "cliques": 368.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 22.53,
-          "ctr": 0.0354,
-          "cpc": 0.64,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD02_BTB_26-11_Marcelo",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-          "conjunto": "AUTO | Advantage | AD02-nov",
-          "amostra_ok": false,
-          "gasto": 170.71,
-          "impr": 1679.0,
-          "cliques": 16.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 101.67,
-          "ctr": 0.0095,
-          "cpc": 10.67,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD04_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio",
-          "conjunto": "AUTO | Interesses | ad04",
-          "amostra_ok": false,
-          "gasto": 426.82,
-          "impr": 7239.0,
-          "cliques": 1054.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 58.96,
-          "ctr": 0.1456,
-          "cpc": 0.4,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        {
-          "nome": "AD01_BTB_26-11_Auricelio",
-          "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio",
-          "conjunto": "AUTO | Interesses | ad01",
-          "amostra_ok": false,
-          "gasto": 256.18,
-          "impr": 4754.0,
-          "cliques": 739.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpm": 53.89,
-          "ctr": 0.1554,
-          "cpc": 0.35,
-          "convf": 0.0,
-          "cpl": null,
-          "txmql": null,
-          "cpmql": null,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        }
-      ],
-      "nota_saude": {
-        "nota": 9.9,
-        "provisoria": true,
-        "classificacao": "Excelente",
-        "motivo": "Nota provisória: sem dados suficientes para conversao_pagina, vendas, consistencia.",
-        "subnotas": {
-          "aquisicao": 10.0,
-          "conversao_pagina": null,
-          "qualificacao": 9.7,
-          "vendas": null,
-          "consistencia": null,
-          "confiabilidade_dados": 10.0
-        }
-      },
-      "whatsapp_numeros": {
-        "periodo_label": "Mês passado",
-        "periodo_range": "01/10/2026 a 31/10/2026",
-        "gasto": "R$ 8.455,44",
-        "cpm": "R$ 53,25",
-        "ctr": "4,9%",
-        "connect_rate": "Não disponível",
-        "conv_lp": "Não disponível",
-        "leads": "196",
-        "cpl": "R$ 43,14",
-        "mqls": "54",
-        "cpa_cpmql": "R$ 156,58",
-        "vendas": "Não disponível",
-        "faturamento": "Não disponível",
-        "cac": "Não disponível",
-        "roas": "Não disponível",
-        "ticket_medio": "Não disponível",
-        "saude_funil": "9.9/10 — Excelente (provisória)"
-      },
-      "comparativo_periodo_anterior": {
-        "range": {
-          "de": "2026-09-01",
-          "ate": "2026-09-30"
-        },
-        "metodo": "mês retrasado completo",
-        "total": {
-          "gasto": 6920.41,
-          "impr": 77632.0,
-          "cliques": 1044.0,
-          "leads": 203,
-          "mqls": 40,
-          "cpm": 89.14,
-          "ctr": 0.0134,
-          "cpc": 6.63,
-          "convf": 0.1944,
-          "cpl": 34.09,
-          "txmql": 0.197,
-          "cpmql": 173.01,
-          "checkins": null,
-          "txcheckin": null,
-          "cpcin": null,
-          "presencas": null,
-          "txpres": null,
-          "cpp": null,
-          "vendas": null,
-          "txvenda": null,
-          "fat": null,
-          "cac": null,
-          "roas": null,
-          "ticket": null
-        },
-        "variacao": {
-          "gasto": {
-            "atual": 8455.444382000001,
-            "anterior": 6920.406292800005,
-            "delta_abs": 1535.0381,
-            "delta_pct": 0.2218,
-            "delta_pp": null,
-            "direcao": "piorou",
-            "material": true
-          },
-          "impr": {
-            "atual": 158775.0,
-            "anterior": 77632.0,
-            "delta_abs": 81143.0,
-            "delta_pct": 1.0452,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "cliques": {
-            "atual": 7793.0,
-            "anterior": 1044.0,
-            "delta_abs": 6749.0,
-            "delta_pct": 6.4646,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "leads": {
-            "atual": 196,
-            "anterior": 203,
-            "delta_abs": -7,
-            "delta_pct": -0.0345,
-            "delta_pp": null,
-            "direcao": "piorou",
-            "material": false
-          },
-          "mqls": {
-            "atual": 54,
-            "anterior": 40,
-            "delta_abs": 14,
-            "delta_pct": 0.35,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "cpm": {
-            "atual": 53.25425527948355,
-            "anterior": 89.14373316158292,
-            "delta_abs": -35.8895,
-            "delta_pct": -0.4026,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "ctr": {
-            "atual": 0.0490820343253031,
-            "anterior": 0.013448062654575432,
-            "delta_abs": 0.0356,
-            "delta_pct": 2.6497,
-            "delta_pp": 3.56,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "cpc": {
-            "atual": 1.0850050535095601,
-            "anterior": 6.628741659770119,
-            "delta_abs": -5.5437,
-            "delta_pct": -0.8363,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "cpl": {
-            "atual": 43.14002235714287,
-            "anterior": 34.09067139310347,
-            "delta_abs": 9.0494,
-            "delta_pct": 0.2654,
-            "delta_pp": null,
-            "direcao": "piorou",
-            "material": true
-          },
-          "convf": {
-            "atual": 0.025150776337738996,
-            "anterior": 0.19444444444444445,
-            "delta_abs": -0.1693,
-            "delta_pct": -0.8707,
-            "delta_pp": -16.93,
-            "direcao": "piorou",
-            "material": true
-          },
-          "txmql": {
-            "atual": 0.2755102040816326,
-            "anterior": 0.19704433497536947,
-            "delta_abs": 0.0785,
-            "delta_pct": 0.3982,
-            "delta_pp": 7.85,
-            "direcao": "melhorou",
-            "material": true
-          },
-          "cpmql": {
-            "atual": 156.5823033703704,
-            "anterior": 173.01015732000013,
-            "delta_abs": -16.4279,
-            "delta_pct": -0.095,
-            "delta_pp": null,
-            "direcao": "melhorou",
-            "material": false
-          }
-        }
-      },
-      "criativos_consolidado": [
-        {
-          "anuncio": "AD002_VIDEO_BTBExp-CAP",
-          "n_estruturas": 5,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-              "conjunto": "AUTO | Advantage | AD02"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-27 | Teste de Ads | BidCap | Marcelo",
-              "conjunto": "AUTO | Advantage | AD02"
-            },
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-09-11 | BidCap",
-              "conjunto": "01 | AUTO | Advantage OFF | AD02"
-            },
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-09-03 | Teste de Publicos",
-              "conjunto": "AUTO | Advantage OFF"
-            }
-          ],
-          "gasto": 2214.63,
-          "impr": 41879.0,
-          "cliques": 395.0,
-          "leads": 89,
-          "mqls": 16,
-          "cpmql": 138.41,
-          "txmql": 0.1798,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-            "conjunto": "AUTO | Advantage | Mix Ads",
-            "cpmql": 112.55
-          },
-          "pior_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-            "conjunto": "AUTO | Advantage | AD02",
-            "cpmql": 272.43
-          }
-        },
-        {
-          "anuncio": "AD03_BTB_26-11_Auricelio",
-          "n_estruturas": 4,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD03-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio",
-              "conjunto": "AUTO | Interesses | ad03"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad03"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD03-nov M"
-            }
-          ],
-          "gasto": 603.92,
-          "impr": 9559.0,
-          "cliques": 1115.0,
-          "leads": 3,
-          "mqls": 1,
-          "cpmql": 603.92,
-          "txmql": 0.3333,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-            "conjunto": "AUTO | Advantage | AD03-nov",
-            "cpmql": 66.03
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD05_BTB_26-11_Marcelo",
-          "n_estruturas": 6,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-              "conjunto": "AUTO | Advantage | AD05-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad05"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad05"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad05"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-27 | Teste de Ads | BidCap | Marcelo",
-              "conjunto": "AUTO | Advantage | AD05-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 580.5,
-          "impr": 9696.0,
-          "cliques": 565.0,
-          "leads": 6,
-          "mqls": 1,
-          "cpmql": 580.5,
-          "txmql": 0.1667,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-            "conjunto": "AUTO | Advantage | AD05-nov",
-            "cpmql": 240.35
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD04_BTB_26-11_Auricelio",
-          "n_estruturas": 4,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD04-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad04"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio",
-              "conjunto": "AUTO | Interesses | ad04"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD04-nov M"
-            }
-          ],
-          "gasto": 567.56,
-          "impr": 9682.0,
-          "cliques": 1081.0,
-          "leads": 5,
-          "mqls": 1,
-          "cpmql": 567.56,
-          "txmql": 0.2,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-            "conjunto": "AUTO | Advantage | AD04-nov",
-            "cpmql": 60.57
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD02_BTB_26-11_Auricelio",
-          "n_estruturas": 4,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD02-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad02"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio",
-              "conjunto": "AUTO | Interesses | ad02"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-              "conjunto": "AUTO | Advantage | AD02-nov M"
-            }
-          ],
-          "gasto": 546.54,
-          "impr": 10229.0,
-          "cliques": 1025.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpmql": 546.54,
-          "txmql": 1.0,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Auricelio",
-            "conjunto": "AUTO | Advantage | AD02-nov",
-            "cpmql": 42.6
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD04_BTB_26-11_Marcelo",
-          "n_estruturas": 6,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-              "conjunto": "AUTO | Advantage | AD04-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad04"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad04"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad04"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-27 | Teste de Ads | BidCap | Marcelo",
-              "conjunto": "AUTO | Advantage | AD04-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 522.91,
-          "impr": 9931.0,
-          "cliques": 450.0,
-          "leads": 3,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD03_BTB_26-11_Marcelo",
-          "n_estruturas": 6,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-              "conjunto": "AUTO | Advantage | AD03-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad03"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad03"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad03"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-27 | Teste de Ads | BidCap | Marcelo",
-              "conjunto": "AUTO | Advantage | AD03-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 497.14,
-          "impr": 9271.0,
-          "cliques": 379.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD01_BTB_26-11_Marcelo",
-          "n_estruturas": 6,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-              "conjunto": "AUTO | Advantage | AD01-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad01"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad01"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad01"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-27 | Teste de Ads | BidCap | Marcelo",
-              "conjunto": "AUTO | Advantage | AD01-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 497.13,
-          "impr": 11930.0,
-          "cliques": 451.0,
-          "leads": 2,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD02_BTB_26-11_Marcelo",
-          "n_estruturas": 6,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad02"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad02"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad02"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | Marcelo",
-              "conjunto": "AUTO | Advantage | AD02-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-27 | Teste de Ads | BidCap | Marcelo",
-              "conjunto": "AUTO | Advantage | AD02-nov"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | Teste de Ads | 1-1-X | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 435.09,
-          "impr": 7060.0,
-          "cliques": 415.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD01_BTB_26-11_Auricelio",
-          "n_estruturas": 2,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad01"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio",
-              "conjunto": "AUTO | Interesses | ad01"
-            }
-          ],
-          "gasto": 274.74,
-          "impr": 5222.0,
-          "cliques": 752.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD06_BTB_26-11_Marcelo",
-          "n_estruturas": 3,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad06"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad06"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad06"
-            }
-          ],
-          "gasto": 273.57,
-          "impr": 5452.0,
-          "cliques": 267.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD09_BTB_26-11_Marcelo",
-          "n_estruturas": 3,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad09"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad09"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad09"
-            }
-          ],
-          "gasto": 268.39,
-          "impr": 11083.0,
-          "cliques": 380.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD08_BTB_26-11_Marcelo",
-          "n_estruturas": 3,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad08"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad08"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad08"
-            }
-          ],
-          "gasto": 252.0,
-          "impr": 3740.0,
-          "cliques": 225.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD07_BTB_26-11_Marcelo",
-          "n_estruturas": 3,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento",
-              "conjunto": "AUTO | Interesses | ad07"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo",
-              "conjunto": "AUTO | Interesses | ad07"
-            },
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Marcelo | Evento | Dia 2",
-              "conjunto": "AUTO | Interesses | ad07"
-            }
-          ],
-          "gasto": 241.91,
-          "impr": 3169.0,
-          "cliques": 184.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD07_vid_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-              "conjunto": "AUTO | Advantage"
-            }
-          ],
-          "gasto": 145.51,
-          "impr": 2660.0,
-          "cliques": 21.0,
-          "leads": 3,
-          "mqls": 1,
-          "cpmql": 145.51,
-          "txmql": 0.3333,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-            "conjunto": "AUTO | Advantage",
-            "cpmql": 145.51
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD001_VIDEO_BTBExp-CAP",
-          "n_estruturas": 3,
-          "estruturas": [
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-07-25 | Teste de Ads",
-              "conjunto": "AUTO | Advantage | AD01"
-            },
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-09-03 | Teste de Publicos",
-              "conjunto": "AUTO | Advantage OFF"
-            },
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-09-11 | BidCap",
-              "conjunto": "02 | AUTO | Advantage OFF | AD01"
-            }
-          ],
-          "gasto": 85.92,
-          "impr": 938.0,
-          "cliques": 10.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpmql": 85.92,
-          "txmql": 1.0,
-          "melhor_estrutura": {
-            "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-07-25 | Teste de Ads",
-            "conjunto": "AUTO | Advantage | AD01",
-            "cpmql": 48.22
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD14_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 74.36,
-          "impr": 1101.0,
-          "cliques": 11.0,
-          "leads": 4,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD004_VIDEO_BTBExp-CAP",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | CBO | 2026-08-04 | Teste de Ads",
-              "conjunto": "AUTO | Advantage | Andromeda"
-            }
-          ],
-          "gasto": 46.18,
-          "impr": 197.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD06_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad06"
-            }
-          ],
-          "gasto": 44.03,
-          "impr": 1016.0,
-          "cliques": 13.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD12_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 42.86,
-          "impr": 570.0,
-          "cliques": 5.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpmql": 42.86,
-          "txmql": 1.0,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-            "conjunto": "AUTO | Advantage | Mix Ads",
-            "cpmql": 42.86
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD05_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad05"
-            }
-          ],
-          "gasto": 39.15,
-          "impr": 895.0,
-          "cliques": 12.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD09_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad09"
-            }
-          ],
-          "gasto": 32.72,
-          "impr": 834.0,
-          "cliques": 10.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD10_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 29.53,
-          "impr": 481.0,
-          "cliques": 2.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpmql": 29.53,
-          "txmql": 1.0,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-            "conjunto": "AUTO | Advantage | Mix Ads",
-            "cpmql": 29.53
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD032_VIDEO_BTBExp-CAP",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-09-11 | BidCap",
-              "conjunto": "03 | AUTO | Advantage OFF | AD32"
-            }
-          ],
-          "gasto": 22.26,
-          "impr": 251.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD06_vid_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-              "conjunto": "AUTO | Advantage"
-            }
-          ],
-          "gasto": 21.87,
-          "impr": 172.0,
-          "cliques": 3.0,
-          "leads": 1,
-          "mqls": 1,
-          "cpmql": 21.87,
-          "txmql": 1.0,
-          "melhor_estrutura": {
-            "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-            "conjunto": "AUTO | Advantage",
-            "cpmql": 21.87
-          },
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD08_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad08"
-            }
-          ],
-          "gasto": 21.74,
-          "impr": 595.0,
-          "cliques": 12.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD013_VIDEO_BTBExp-CAP",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-07-25 | Teste de Ads",
-              "conjunto": "AUTO | Advantage | AD13"
-            }
-          ],
-          "gasto": 21.35,
-          "impr": 161.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD05_vid_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-              "conjunto": "AUTO | Advantage"
-            }
-          ],
-          "gasto": 18.76,
-          "impr": 321.0,
-          "cliques": 3.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": 0.0,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD07_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | CONV | 2026-10-20 | Teste Ads | Auricelio | Evento",
-              "conjunto": "AUTO | Interesses | ad07"
-            }
-          ],
-          "gasto": 12.39,
-          "impr": 372.0,
-          "cliques": 7.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD17_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 5.3,
-          "impr": 47.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD15_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 5.27,
-          "impr": 70.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD08_vid_BTB_26-11_Auricelio",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | ML | Auricelio",
-              "conjunto": "AUTO | Advantage"
-            }
-          ],
-          "gasto": 4.95,
-          "impr": 114.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD16_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 2.61,
-          "impr": 34.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD13_BTB_26-11_Marcelo",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp_26-11 | E2-CAP | P2-FRIO | LEAD | 2026-10-26 | HL | Marcelo",
-              "conjunto": "AUTO | Advantage | Mix Ads"
-            }
-          ],
-          "gasto": 1.51,
-          "impr": 27.0,
-          "cliques": 0.0,
-          "leads": 0,
-          "mqls": 0,
-          "cpmql": null,
-          "txmql": null,
-          "melhor_estrutura": null,
-          "pior_estrutura": null
-        },
-        {
-          "anuncio": "AD017_VIDEO_BTBExp-CAP",
-          "n_estruturas": 1,
-          "estruturas": [
-            {
-              "campanha": "BTBExp | E2-CAP | P2-FRIO | LEAD | ABO | 2026-09-03 | Teste de Publicos",
-              "conjunto": "AUTO | Advantage OFF"
-            }
-          ],
-          "gasto": 1.16,
-          "impr": 16.0,
           "cliques": 0.0,
           "leads": 0,
           "mqls": 0,
@@ -7683,14 +5651,14 @@
         }
       ],
       "nota_saude": {
-        "nota": 9.1,
+        "nota": 9.3,
         "provisoria": true,
         "classificacao": "Excelente",
         "motivo": "Nota provisória: sem dados suficientes para conversao_pagina, vendas, consistencia.",
         "subnotas": {
           "aquisicao": 10.0,
           "conversao_pagina": null,
-          "qualificacao": 7.3,
+          "qualificacao": 8.0,
           "vendas": null,
           "consistencia": null,
           "confiabilidade_dados": 10.0
@@ -7713,7 +5681,7 @@
         "cac": "Não disponível",
         "roas": "Não disponível",
         "ticket_medio": "Não disponível",
-        "saude_funil": "9.1/10 — Excelente (provisória)"
+        "saude_funil": "9.3/10 — Excelente (provisória)"
       },
       "comparativo_periodo_anterior": {
         "range": {
